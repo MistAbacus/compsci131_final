@@ -48,4 +48,5 @@ Known Issues / Limitations
 • Within the 2 pointer matching section it will not match refunds that add together to be one price (ex. if you pay $30  but get 3x $10 refunds it will not be properly matched)
 • Refunds will also only be matched to within 0.01, so refunds that are off by a penny will not be matched.  
 •  program does not prevent user from entering blank or otherwise nonsensical description or category, the same thing applies to dates as well (ex. one could theoretically enter 99/99/9999) 
+• If you load a session from a saved file that has a blank line would cause an IndexError and crash the load.
  
