@@ -49,4 +49,5 @@ Known Issues / Limitations
 • Refunds will also only be matched to within 0.01, so refunds that are off by a penny will not be matched.  
 •  program does not prevent user from entering blank or otherwise nonsensical description or category, the same thing applies to dates as well (ex. one could theoretically enter 99/99/9999) 
 • If you load a session from a saved file that has a blank line would cause an IndexError and crash the load.
+• Option 8 will crash if something that is not formatted properly is entered, it is suggested to not do this 
  
