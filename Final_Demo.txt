@@ -1,0 +1,328 @@
+#please not the full demo was too long for a screenshot, so i copy and pasted the terminal text here)
+Press enter to continue
+
+===== FinTrack Menu =====
+1. Load transactions from file
+2. View all transactions
+3. Add a new transaction
+4. Category summary
+5. Monthly spending matrix
+6. Set a budget limit
+7. Find refund/purchase matches
+8. Search for a transaction by date
+9. Export report to file
+10. Save session
+11. Load session
+12. Quit
+Choose an option: 1
+You choose 1
+Press enter to continue
+
+===== FinTrack Menu =====
+1. Load transactions from file
+2. View all transactions
+3. Add a new transaction
+4. Category summary
+5. Monthly spending matrix
+6. Set a budget limit
+7. Find refund/purchase matches
+8. Search for a transaction by date
+9. Export report to file
+10. Save session
+11. Load session
+12. Quit
+Choose an option: 2
+01/03/2026  Paycheck  Income  $2100.0
+01/05/2026  Grocery Mart  Groceries  $-86.47
+01/07/2026  Apartment Rent  Rent  $-950.0
+01/09/2026  Electric Co  Utilities  $-64.2
+01/12/2026  Campus Bites  Dining  $-18.75
+01/15/2026  Movie Night  Entertainment  $-24.0
+01/18/2026  Bus Pass  Transport  $-45.0
+01/20/2026  Grocery Mart  Groceries  $-72.1
+01/22/2026  Shoe Store Return  Shopping  $64.99
+01/22/2026  Shoe Store  Shopping  $-64.99
+02/03/2026  Paycheck  Income  $2100.0
+02/05/2026  Grocery Mart  Groceries  $-91.33
+02/07/2026  Apartment Rent  Rent  $-950.0
+02/09/2026  Electric Co  Utilities  $-58.1
+02/11/2026  Campus Bites  Dining  $-22.4
+02/14/2026  Concert Tickets  Entertainment  $-75.0
+02/18/2026  Bus Pass  Transport  $-45.0
+02/21/2026  Grocery Mart  Groceries  $-80.05
+02/24/2026  Streaming Service  Entertainment  $-15.99
+03/03/2026  Paycheck  Income  $2100.0
+03/05/2026  Grocery Mart  Groceries  $-95.6
+03/07/2026  Apartment Rent  Rent  $-950.0
+03/09/2026  Electric Co  Utilities  $-70.85
+03/13/2026  Campus Bites  Dining  $-19.1
+03/16/2026  Textbook Store  Shopping  $-120.0
+03/16/2026  Textbook Refund  Shopping  $120.0
+03/19/2026  Bus Pass  Transport  $-45.0
+03/23/2026  Grocery Mart  Groceries  $-88.9
+03/27/2026  Streaming Service  Entertainment  $-15.99
+04/03/2026  Paycheck  Income  $2100.0
+04/05/2026  Grocery Mart  Groceries  $-102.15
+04/07/2026  Apartment Rent  Rent  $-950.0
+04/09/2026  Electric Co  Utilities  $-66.4
+04/12/2026  Campus Bites  Dining  $-21.85
+04/18/2026  Bus Pass  Transport  $-45.0
+04/22/2026  Concert Tickets  Entertainment  $-50.0
+04/26/2026  Grocery Mart  Groceries  $-79.2
+Press enter to continue
+
+===== FinTrack Menu =====
+1. Load transactions from file
+2. View all transactions
+3. Add a new transaction
+4. Category summary
+5. Monthly spending matrix
+6. Set a budget limit
+7. Find refund/purchase matches
+8. Search for a transaction by date
+9. Export report to file
+10. Save session
+11. Load session
+12. Quit
+Choose an option: 3
+Enter date (MM/DD/YYYY): 12/12/1980
+Enter description: This is a test!
+Enter category: Rent
+Enter amount: 1200
+Transaction added successfully.
+Press enter to continue
+
+===== FinTrack Menu =====
+1. Load transactions from file
+2. View all transactions
+3. Add a new transaction
+4. Category summary
+5. Monthly spending matrix
+6. Set a budget limit
+7. Find refund/purchase matches
+8. Search for a transaction by date
+9. Export report to file
+10. Save session
+11. Load session
+12. Quit
+Choose an option: 4
+Rent -5000.00
+Income 8400.00
+Transport -180.00
+Utilities -259.55
+Dining -82.10
+Shopping 0.00
+Entertainment -180.98
+Groceries -695.80
+Press enter to continue
+
+===== FinTrack Menu =====
+1. Load transactions from file
+2. View all transactions
+3. Add a new transaction
+4. Category summary
+5. Monthly spending matrix
+6. Set a budget limit
+7. Find refund/purchase matches
+8. Search for a transaction by date
+9. Export report to file
+10. Save session
+11. Load session
+12. Quit
+Choose an option: 5
+
+___Monthly Spending Matrix___
+            Jan    Feb    Mar    Apr    May    Jun    Jul    Aug    Sep    Oct    Nov    Dec
+Income: -2100.00    -2100.00    -2100.00    -2100.00    0.00    0.00    0.00    0.00    0.00    0.00    0.00    0.00
+Groceries: 158.57    171.38    184.50    181.35    0.00    0.00    0.00    0.00    0.00    0.00    0.00    0.00
+Rent: 950.00    950.00    950.00    950.00    0.00    0.00    0.00    0.00    0.00    0.00    0.00    1200.00
+Utilities: 64.20    58.10    70.85    66.40    0.00    0.00    0.00    0.00    0.00    0.00    0.00    0.00
+Dining: 18.75    22.40    19.10    21.85    0.00    0.00    0.00    0.00    0.00    0.00    0.00    0.00
+Entertainment: 24.00    90.99    15.99    50.00    0.00    0.00    0.00    0.00    0.00    0.00    0.00    0.00
+Transport: 45.00    45.00    45.00    45.00    0.00    0.00    0.00    0.00    0.00    0.00    0.00    0.00
+Shopping: 0.00    0.00    0.00    0.00    0.00    0.00    0.00    0.00    0.00    0.00    0.00    0.00
+Press enter to continue
+
+===== FinTrack Menu =====
+1. Load transactions from file
+2. View all transactions
+3. Add a new transaction
+4. Category summary
+5. Monthly spending matrix
+6. Set a budget limit
+7. Find refund/purchase matches
+8. Search for a transaction by date
+9. Export report to file
+10. Save session
+11. Load session
+12. Quit
+Choose an option: 6
+Enter category to budget: Rent
+Enter monthly limit: 2200
+Budget for 'Rent' set to $2200.00
+Press enter to continue
+
+===== FinTrack Menu =====
+1. Load transactions from file
+2. View all transactions
+3. Add a new transaction
+4. Category summary
+5. Monthly spending matrix
+6. Set a budget limit
+7. Find refund/purchase matches
+8. Search for a transaction by date
+9. Export report to file
+10. Save session
+11. Load session
+12. Quit
+Choose an option: 7
+
+Found 2 match(es):
+MATCH FOUND:
+  03/16/2026  Textbook Store  Shopping  $-120.0
+  03/16/2026  Textbook Refund  Shopping  $120.0
+MATCH FOUND:
+  01/22/2026  Shoe Store  Shopping  $-64.99
+  01/22/2026  Shoe Store Return  Shopping  $64.99
+Press enter to continue
+
+===== FinTrack Menu =====
+1. Load transactions from file
+2. View all transactions
+3. Add a new transaction
+4. Category summary
+5. Monthly spending matrix
+6. Set a budget limit
+7. Find refund/purchase matches
+8. Search for a transaction by date
+9. Export report to file
+10. Save session
+11. Load session
+12. Quit
+Choose an option: 8
+Enter date to search (MM/DD/YYYY): 01/03/2026
+
+Found 1 transaction(s) on 01/03/2026:
+01/03/2026  Paycheck  Income  $2100.0
+Press enter to continue
+
+===== FinTrack Menu =====
+1. Load transactions from file
+2. View all transactions
+3. Add a new transaction
+4. Category summary
+5. Monthly spending matrix
+6. Set a budget limit
+7. Find refund/purchase matches
+8. Search for a transaction by date
+9. Export report to file
+10. Save session
+11. Load session
+12. Quit
+Choose an option: 9
+Report exported to transactions_export.txt
+Press enter to continue
+
+===== FinTrack Menu =====
+1. Load transactions from file
+2. View all transactions
+3. Add a new transaction
+4. Category summary
+5. Monthly spending matrix
+6. Set a budget limit
+7. Find refund/purchase matches
+8. Search for a transaction by date
+9. Export report to file
+10. Save session
+11. Load session
+12. Quit
+Choose an option: 10
+Session saved to transactions_save.txt
+Press enter to continue
+
+===== FinTrack Menu =====
+1. Load transactions from file
+2. View all transactions
+3. Add a new transaction
+4. Category summary
+5. Monthly spending matrix
+6. Set a budget limit
+7. Find refund/purchase matches
+8. Search for a transaction by date
+9. Export report to file
+10. Save session
+11. Load session
+12. Quit
+Choose an option: 11
+Session loaded from transactions_save.txt
+Press enter to continue
+
+===== FinTrack Menu =====
+1. Load transactions from file
+2. View all transactions
+3. Add a new transaction
+4. Category summary
+5. Monthly spending matrix
+6. Set a budget limit
+7. Find refund/purchase matches
+8. Search for a transaction by date
+9. Export report to file
+10. Save session
+11. Load session
+12. Quit
+Choose an option: 2
+01/03/2026  Paycheck  Income  $2100.0
+01/05/2026  Grocery Mart  Groceries  $-86.47
+01/07/2026  Apartment Rent  Rent  $-950.0
+01/09/2026  Electric Co  Utilities  $-64.2
+01/12/2026  Campus Bites  Dining  $-18.75
+01/15/2026  Movie Night  Entertainment  $-24.0
+01/18/2026  Bus Pass  Transport  $-45.0
+01/20/2026  Grocery Mart  Groceries  $-72.1
+01/22/2026  Shoe Store Return  Shopping  $64.99
+01/22/2026  Shoe Store  Shopping  $-64.99
+02/03/2026  Paycheck  Income  $2100.0
+02/05/2026  Grocery Mart  Groceries  $-91.33
+02/07/2026  Apartment Rent  Rent  $-950.0
+02/09/2026  Electric Co  Utilities  $-58.1
+02/11/2026  Campus Bites  Dining  $-22.4
+02/14/2026  Concert Tickets  Entertainment  $-75.0
+02/18/2026  Bus Pass  Transport  $-45.0
+02/21/2026  Grocery Mart  Groceries  $-80.05
+02/24/2026  Streaming Service  Entertainment  $-15.99
+03/03/2026  Paycheck  Income  $2100.0
+03/05/2026  Grocery Mart  Groceries  $-95.6
+03/07/2026  Apartment Rent  Rent  $-950.0
+03/09/2026  Electric Co  Utilities  $-70.85
+03/13/2026  Campus Bites  Dining  $-19.1
+03/16/2026  Textbook Store  Shopping  $-120.0
+03/16/2026  Textbook Refund  Shopping  $120.0
+03/19/2026  Bus Pass  Transport  $-45.0
+03/23/2026  Grocery Mart  Groceries  $-88.9
+03/27/2026  Streaming Service  Entertainment  $-15.99
+04/03/2026  Paycheck  Income  $2100.0
+04/05/2026  Grocery Mart  Groceries  $-102.15
+04/07/2026  Apartment Rent  Rent  $-950.0
+04/09/2026  Electric Co  Utilities  $-66.4
+04/12/2026  Campus Bites  Dining  $-21.85
+04/18/2026  Bus Pass  Transport  $-45.0
+04/22/2026  Concert Tickets  Entertainment  $-50.0
+04/26/2026  Grocery Mart  Groceries  $-79.2
+12/12/1980  This is a test!  Rent  $-1200.0
+Press enter to continue
+
+===== FinTrack Menu =====
+1. Load transactions from file
+2. View all transactions
+3. Add a new transaction
+4. Category summary
+5. Monthly spending matrix
+6. Set a budget limit
+7. Find refund/purchase matches
+8. Search for a transaction by date
+9. Export report to file
+10. Save session
+11. Load session
+12. Quit
+Choose an option: 12
+Goodbye!
