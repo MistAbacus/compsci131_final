@@ -38,16 +38,19 @@ The program manually parses text files using string methods  and demonstrates th
 12. Quits: Exits the program. 
  
 
-...
+---
 
  
 Known Issues / Limitations
-• Date Format: The program expects dates to be strictly formatted as MM/DD/YYYY. (Other formats may cause sorting or binary search errors)
-• Commas in Descriptions: Because the data file is parsed by splitting on commas, a description containing a comma (ex. "Target, Inc.") will break the parsing logic.
-• It is assumed the data file is somewhat clean/correctly written, if anything is manually typed into the wrong section or is formatted in a way the program does not expect, the program may crash (as it was not designed for this)
-• Within the 2 pointer matching section it will not match refunds that add together to be one price (ex. if you pay $30  but get 3x $10 refunds it will not be properly matched)
-• Refunds will also only be matched to within 0.01, so refunds that are off by a penny will not be matched.  
-•  program does not prevent user from entering blank or otherwise nonsensical description or category, the same thing applies to dates as well (ex. one could theoretically enter 99/99/9999) 
-• If you load a session from a saved file that has a blank line would cause an IndexError and crash the load.
-• Option 8 will crash if something that is not formatted properly is entered, it is suggested to not do this 
+- Date Format: The program expects dates to be strictly formatted as MM/DD/YYYY. (Other formats may cause sorting or binary search errors)
+- Commas in Descriptions: Because the data file is parsed by splitting on commas, a description containing a comma (ex. "Target, Inc.") will break the parsing logic.
+- It is assumed the data file is somewhat clean/correctly written, if anything is manually typed into the wrong section or is formatted in a way the program does not expect, the program may crash (as it was not designed for this)
+- Within the 2 pointer matching section it will not match refunds that add together to be one price (ex. if you pay $30  but get 3x $10 refunds it will not be properly matched)
+- Refunds will also only be matched to within 0.01, so refunds that are off by a penny will not be matched.  
+-  program does not prevent user from entering blank or otherwise nonsensical description or category, the same thing applies to dates as well (ex. one could theoretically enter 99/99/9999) 
+- If you load a session from a saved file that has a blank line would cause an IndexError and crash the load.
+- Option 8 will crash if something that is not formatted properly is entered, it is suggested to not do this 
+- Option 5 will crash if an incorrectly formatted date is in the file.
+- Category matching  was attempted to be added to the Two-pointer refund matching, but it could not be implemented correctly before the deadline, the only way it got close (still couldn't get it completely working) was to use nested loops (which the directions say not to use) 
+    
  
